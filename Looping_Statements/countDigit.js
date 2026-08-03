@@ -8,7 +8,7 @@ while (num > 0){
     num = Math.floor(num/10);
 }
 if(count == 0){
-    console.log(`1 digit in the number ${temp}`);
+    console.log(`${temp} is a 1 digit number`);
 } else {
-    console.log(`${count} digit in the number ${temp}`);
+    console.log(`${temp} is a ${count} digit number`);
 }
