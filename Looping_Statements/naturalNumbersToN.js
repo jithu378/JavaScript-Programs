@@ -1,4 +1,4 @@
-// Print 1 to N numbers using loop
+// Print 1 to N natural numbers using loop
 
 // Using for loop
 
