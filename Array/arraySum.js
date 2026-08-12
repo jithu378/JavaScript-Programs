@@ -5,4 +5,4 @@ let sum = 0;
 for(let value of arr){
     sum += value;
 }
-console.log(sum)
+console.log(sum);
